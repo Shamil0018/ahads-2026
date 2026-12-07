@@ -20,6 +20,9 @@ export const Route = createFileRoute("/program")({
   component: ProgramPage,
 });
 
+const SCHEDULE_URL =
+  "https://drive.google.com/file/d/1r5WQ_l2vyWRMW6HjDd8F_lgGjPddUk6l/view?usp=sharing";
+
 const days = [
   {
     date: "Tuesday · 15 December",
@@ -105,7 +108,7 @@ function ProgramPage() {
   return (
     <div className="container-prose py-20">
       <PageHeader
-        eyebrow="Scientific Program [TBA]"
+        eyebrow="Scientific Program"
         title="Four Days of Lectures, Talks and Discussions"
         intro=""
       />
@@ -119,11 +122,19 @@ function ProgramPage() {
               15–18th Dec
             </span>
           </div>
-          <h2 className="font-serif text-3xl text-primary font-bold mb-4">To Be Announced (TBA)</h2>
+          <h2 className="font-serif text-3xl text-primary font-bold mb-4">Schedule Available</h2>
           <div className="rule-gold w-20 mx-auto my-5" />
           <p className="text-muted-foreground text-sm leading-relaxed">
-            The detailed scientific program and daily schedule will be announced soon.
+            The schedule can be accessed via the link below.
           </p>
+          <a
+            href={SCHEDULE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="relative mt-8 inline-flex items-center border border-primary px-7 py-3 text-xs uppercase tracking-[0.22em] text-primary font-semibold transition-colors hover:bg-primary hover:text-primary-foreground"
+          >
+            View Schedule
+          </a>
         </div>
       </div>
     </div>
