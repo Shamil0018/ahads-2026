@@ -122,9 +122,7 @@ function ProgramPage() {
               15–18th Dec
             </span>
           </div>
-          <h2 className="font-serif text-3xl text-primary font-bold mb-4">Schedule Available</h2>
-          <div className="rule-gold w-20 mx-auto my-5" />
-          <p className="text-muted-foreground text-sm leading-relaxed">
+          <p className="mt-8 text-muted-foreground text-sm leading-relaxed">
             The schedule can be accessed via the link below.
           </p>
           <a
