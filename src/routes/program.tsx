@@ -21,7 +21,7 @@ export const Route = createFileRoute("/program")({
 });
 
 const SCHEDULE_URL =
-  "https://drive.google.com/file/d/1r5WQ_l2vyWRMW6HjDd8F_lgGjPddUk6l/view?usp=sharing";
+  "https://drive.google.com/file/d/1Wk7p85IumflQ_qMin5-UcQTk_1_ZvE1K/view?usp=sharing";
 
 const days = [
   {
