@@ -20,7 +20,7 @@ export const Route = createFileRoute("/program")({
 });
 
 const SCHEDULE_URL =
-  "https://drive.google.com/file/d/1rGGRyFwqgFBlNPZ7UGX5xtleRQHpqCS1/view?usp=sharing";
+  "https://drive.google.com/file/d/1P1Arv0ex4m9HgXSz47RfG6KP4ewnKFm-/view?usp=sharing";
 
 const days = [
   {
