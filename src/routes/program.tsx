@@ -22,6 +22,9 @@ export const Route = createFileRoute("/program")({
 const SCHEDULE_URL =
   "https://drive.google.com/file/d/1P1Arv0ex4m9HgXSz47RfG6KP4ewnKFm-/view?usp=sharing";
 
+const ABSTRACTS_URL =
+  "https://drive.google.com/file/d/1IzNfPXPsqfyRHuLvMzkpEyIO-sHP4k0m/view?usp=sharing";
+
 const days = [
   {
     date: "Tuesday · 15 December",
@@ -114,6 +117,18 @@ function ProgramPage() {
         className="mt-10 inline-flex items-center border border-primary px-7 py-3 text-xs uppercase tracking-[0.22em] text-primary font-semibold transition-colors hover:bg-primary hover:text-primary-foreground"
       >
         View Schedule
+      </a>
+
+      <h2 className="mt-24 font-serif text-4xl md:text-5xl font-semibold text-primary">
+        Book of Abstracts
+      </h2>
+      <a
+        href={ABSTRACTS_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="mt-10 inline-flex items-center border border-primary px-7 py-3 text-xs uppercase tracking-[0.22em] text-primary font-semibold transition-colors hover:bg-primary hover:text-primary-foreground"
+      >
+        View Abstracts
       </a>
     </div>
   );
