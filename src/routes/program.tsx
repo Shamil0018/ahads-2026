@@ -1,5 +1,4 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { PageHeader } from "@/components/PageHeader";
 
 export const Route = createFileRoute("/program")({
   head: () => ({
@@ -21,7 +20,7 @@ export const Route = createFileRoute("/program")({
 });
 
 const SCHEDULE_URL =
-  "https://drive.google.com/file/d/1Wk7p85IumflQ_qMin5-UcQTk_1_ZvE1K/view?usp=sharing";
+  "https://drive.google.com/file/d/1rGGRyFwqgFBlNPZ7UGX5xtleRQHpqCS1/view?usp=sharing";
 
 const days = [
   {
@@ -106,35 +105,16 @@ const days = [
 
 function ProgramPage() {
   return (
-    <div className="container-prose py-20">
-      <PageHeader
-        eyebrow="Scientific Program"
-        title="Four Days of Lectures, Talks and Discussions"
-        intro=""
-      />
-
-      <div className="max-w-xl mx-auto mt-16 text-center">
-        <div className="border border-border/80 bg-secondary/20 p-12 shadow-soft rounded-sm backdrop-blur-sm relative overflow-hidden group">
-          <div className="absolute inset-0 bg-gradient-to-tr from-accent/5 via-transparent to-transparent opacity-50" />
-          <div className="flex justify-between items-baseline mb-5 text-xs uppercase tracking-[0.25em] text-accent font-semibold border-b border-border/60 pb-3">
-            <span>Schedule</span>
-            <span className="font-sans text-[0.72rem] tracking-[0.1em] font-bold text-foreground/80">
-              15–18th Dec
-            </span>
-          </div>
-          <p className="mt-8 text-muted-foreground text-sm leading-relaxed">
-            The schedule can be accessed via the link below.
-          </p>
-          <a
-            href={SCHEDULE_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="relative mt-8 inline-flex items-center border border-primary px-7 py-3 text-xs uppercase tracking-[0.22em] text-primary font-semibold transition-colors hover:bg-primary hover:text-primary-foreground"
-          >
-            View Schedule
-          </a>
-        </div>
-      </div>
+    <div className="container-prose py-20 text-center">
+      <h1 className="font-serif text-4xl md:text-5xl font-semibold text-primary">Schedule</h1>
+      <a
+        href={SCHEDULE_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="mt-10 inline-flex items-center border border-primary px-7 py-3 text-xs uppercase tracking-[0.22em] text-primary font-semibold transition-colors hover:bg-primary hover:text-primary-foreground"
+      >
+        View Schedule
+      </a>
     </div>
   );
 }
