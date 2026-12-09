@@ -7,6 +7,7 @@ import imgBarbieri from "@/assets/Davide Barbieri.jpeg";
 import imgBehera from "@/assets/Biswaranjan Behera.jpg";
 import imgBhandari from "@/assets/Ayush Bhandari.jpeg";
 import imgGarg from "@/assets/Rahul Garg.jpg";
+import imgGhosh from "@/assets/Abhishek Ghosh.png";
 import imgKrahmer from "@/assets/Felix Krahmer.jpg";
 import imgParhi from "@/assets/Rahul Parhi.webp";
 import imgPereverzyev from "@/assets/Sergei Pereverzyev.jpeg";
@@ -51,6 +52,11 @@ const speakers = [
     name: "Rahul Garg",
     affiliation: "IISER Bhopal, India",
     image: imgGarg,
+  },
+  {
+    name: "Abhishek Ghosh",
+    affiliation: "IIT Madras, India",
+    image: imgGhosh,
   },
   {
     name: "Felix Krahmer",
