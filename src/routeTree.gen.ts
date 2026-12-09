@@ -10,24 +10,17 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as SpeakersRouteImport } from './routes/speakers'
-import { Route as RegistrationRouteImport } from './routes/registration'
 import { Route as ProgramRouteImport } from './routes/program'
 import { Route as GeneralRouteImport } from './routes/general'
 import { Route as GalleryRouteImport } from './routes/gallery'
 import { Route as DeadlinesRouteImport } from './routes/deadlines'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as CommitteeRouteImport } from './routes/committee'
-import { Route as AbstractsRouteImport } from './routes/abstracts'
 import { Route as IndexRouteImport } from './routes/index'
 
 const SpeakersRoute = SpeakersRouteImport.update({
   id: '/speakers',
   path: '/speakers',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const RegistrationRoute = RegistrationRouteImport.update({
-  id: '/registration',
-  path: '/registration',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ProgramRoute = ProgramRouteImport.update({
@@ -60,11 +53,6 @@ const CommitteeRoute = CommitteeRouteImport.update({
   path: '/committee',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AbstractsRoute = AbstractsRouteImport.update({
-  id: '/abstracts',
-  path: '/abstracts',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
@@ -73,90 +61,76 @@ const IndexRoute = IndexRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
-  '/abstracts': typeof AbstractsRoute
   '/committee': typeof CommitteeRoute
   '/contact': typeof ContactRoute
   '/deadlines': typeof DeadlinesRoute
   '/gallery': typeof GalleryRoute
   '/general': typeof GeneralRoute
   '/program': typeof ProgramRoute
-  '/registration': typeof RegistrationRoute
   '/speakers': typeof SpeakersRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
-  '/abstracts': typeof AbstractsRoute
   '/committee': typeof CommitteeRoute
   '/contact': typeof ContactRoute
   '/deadlines': typeof DeadlinesRoute
   '/gallery': typeof GalleryRoute
   '/general': typeof GeneralRoute
   '/program': typeof ProgramRoute
-  '/registration': typeof RegistrationRoute
   '/speakers': typeof SpeakersRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
-  '/abstracts': typeof AbstractsRoute
   '/committee': typeof CommitteeRoute
   '/contact': typeof ContactRoute
   '/deadlines': typeof DeadlinesRoute
   '/gallery': typeof GalleryRoute
   '/general': typeof GeneralRoute
   '/program': typeof ProgramRoute
-  '/registration': typeof RegistrationRoute
   '/speakers': typeof SpeakersRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
-    | '/abstracts'
     | '/committee'
     | '/contact'
     | '/deadlines'
     | '/gallery'
     | '/general'
     | '/program'
-    | '/registration'
     | '/speakers'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
-    | '/abstracts'
     | '/committee'
     | '/contact'
     | '/deadlines'
     | '/gallery'
     | '/general'
     | '/program'
-    | '/registration'
     | '/speakers'
   id:
     | '__root__'
     | '/'
-    | '/abstracts'
     | '/committee'
     | '/contact'
     | '/deadlines'
     | '/gallery'
     | '/general'
     | '/program'
-    | '/registration'
     | '/speakers'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
-  AbstractsRoute: typeof AbstractsRoute
   CommitteeRoute: typeof CommitteeRoute
   ContactRoute: typeof ContactRoute
   DeadlinesRoute: typeof DeadlinesRoute
   GalleryRoute: typeof GalleryRoute
   GeneralRoute: typeof GeneralRoute
   ProgramRoute: typeof ProgramRoute
-  RegistrationRoute: typeof RegistrationRoute
   SpeakersRoute: typeof SpeakersRoute
 }
 
@@ -167,13 +141,6 @@ declare module '@tanstack/react-router' {
       path: '/speakers'
       fullPath: '/speakers'
       preLoaderRoute: typeof SpeakersRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/registration': {
-      id: '/registration'
-      path: '/registration'
-      fullPath: '/registration'
-      preLoaderRoute: typeof RegistrationRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/program': {
@@ -218,13 +185,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CommitteeRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/abstracts': {
-      id: '/abstracts'
-      path: '/abstracts'
-      fullPath: '/abstracts'
-      preLoaderRoute: typeof AbstractsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/': {
       id: '/'
       path: '/'
@@ -237,14 +197,12 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
-  AbstractsRoute: AbstractsRoute,
   CommitteeRoute: CommitteeRoute,
   ContactRoute: ContactRoute,
   DeadlinesRoute: DeadlinesRoute,
   GalleryRoute: GalleryRoute,
   GeneralRoute: GeneralRoute,
   ProgramRoute: ProgramRoute,
-  RegistrationRoute: RegistrationRoute,
   SpeakersRoute: SpeakersRoute,
 }
 export const routeTree = rootRouteImport
