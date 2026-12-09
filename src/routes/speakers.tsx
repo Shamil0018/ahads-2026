@@ -7,13 +7,9 @@ import imgBarbieri from "@/assets/Davide Barbieri.jpeg";
 import imgBehera from "@/assets/Biswaranjan Behera.jpg";
 import imgBhandari from "@/assets/Ayush Bhandari.jpeg";
 import imgGarg from "@/assets/Rahul Garg.jpg";
-import imgIosevich from "@/assets/Alex Iosevich.jpeg";
 import imgKrahmer from "@/assets/Felix Krahmer.jpg";
-import imgAbreu from "@/assets/Luis Daniel Moura de Abreu.jpg";
-import imgNarayanan from "@/assets/E.K. Narayanan.jpg";
 import imgParhi from "@/assets/Rahul Parhi.webp";
 import imgPereverzyev from "@/assets/Sergei Pereverzyev.jpeg";
-import imgShukla from "@/assets/Niraj Kumar Shukla.png";
 import imgSriperumbudur from "@/assets/Bharath Sriperumbudur.jpg";
 import imgSun from "@/assets/Qiyu Sun.jpg";
 import imgThangavelu from "@/assets/S. Thangavelu.jpg";
@@ -52,29 +48,14 @@ const speakers = [
     image: imgBhandari,
   },
   {
-     name: "Rahul Garg",
-     affiliation: "IISER Bhopal, India",
-     image: imgGarg,
-   },
-  {
-    name: "Alex Iosevich",
-    affiliation: "University of Rochester, USA",
-    image: imgIosevich,
+    name: "Rahul Garg",
+    affiliation: "IISER Bhopal, India",
+    image: imgGarg,
   },
   {
     name: "Felix Krahmer",
     affiliation: "TU Darmstadt, Germany",
     image: imgKrahmer,
-  },
-  {
-    name: "Luis Daniel Abreu",
-    affiliation: "Universität Wien, Austria",
-    image: imgAbreu,
-  },
-  {
-    name: "E.K. Narayanan",
-    affiliation: "IISc Bangalore, India",
-    image: imgNarayanan,
   },
   {
     name: "Rahul Parhi",
@@ -85,11 +66,6 @@ const speakers = [
     name: "Sergei Pereverzyev",
     affiliation: "Johann Radon Institute, Austria",
     image: imgPereverzyev,
-  },
-  {
-    name: "Niraj Kumar Shukla",
-    affiliation: "IIT Indore, India",
-    image: imgShukla,
   },
   {
     name: "Bharath Sriperumbudur",
