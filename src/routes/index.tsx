@@ -30,6 +30,7 @@ const speakers = [
   { name: "Biswaranjan Behera", affiliation: "ISI Kolkata, India" },
   { name: "Ayush Bhandari", affiliation: "Imperial College London, UK" },
   { name: "Rahul Garg", affiliation: "IISER Bhopal, India" },
+  { name: "Abhishek Ghosh", affiliation: "IIT Madras, India" },
   { name: "Felix Krahmer", affiliation: "TU Darmstadt, Germany" },
   { name: "Rahul Parhi", affiliation: "University of California San Diego, USA" },
   { name: "Sergei Pereverzyev", affiliation: "Johann Radon Institute, Austria" },
