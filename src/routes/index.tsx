@@ -206,12 +206,6 @@ function HomePage() {
             >
               View Program Schedule
             </Link>
-            <Link
-              to="/registration"
-              className="inline-flex items-center border border-primary bg-primary px-7 py-3 text-xs uppercase tracking-[0.22em] text-primary-foreground font-semibold transition-colors hover:bg-ink-deep"
-            >
-              Registration
-            </Link>
           </div>
         </div>
       </section>
