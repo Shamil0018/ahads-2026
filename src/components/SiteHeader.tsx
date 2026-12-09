@@ -8,7 +8,6 @@ const nav = [
   { to: "/committee", label: "Committee" },
   { to: "/program", label: "Program" },
   { to: "/general", label: "General" },
-  { to: "/registration", label: "Registration & Abstracts" },
   { to: "/deadlines", label: "Deadlines" },
   { to: "/gallery", label: "Gallery" },
   { to: "/contact", label: "Contact" },
