@@ -4,16 +4,16 @@ import { PageHeader } from "@/components/PageHeader";
 export const Route = createFileRoute("/general")({
   head: () => ({
     meta: [
-      { title: "General Information · AHA & DS 2026" },
+      { title: "Practical Information · AHA & DS 2026" },
       {
         name: "description",
         content:
-          "General information for AHA & DS 2026: registration, participation, accommodation, talks, posters, payment and travel.",
+          "Practical information for AHA & DS 2026: venues, dining, stay, travel, registration fees and support.",
       },
-      { property: "og:title", content: "General Information · AHA & DS 2026" },
+      { property: "og:title", content: "Practical Information · AHA & DS 2026" },
       {
         property: "og:description",
-        content: "Registration, accommodation, payment and travel information.",
+        content: "Venues, dining, stay, travel and registration information.",
       },
     ],
   }),
@@ -25,35 +25,6 @@ const mapLink = (query: string, placeId?: string) =>
   (placeId ? `&query_place_id=${placeId}` : "");
 
 const venueInfo = [
-  {
-    heading: "Stay",
-    items: [
-      {
-        label: "Male Participants",
-        place: "Ganga Hostel",
-        map: mapLink("Ganga Hostel, IIT Madras", "ChIJ8WQQOQBdUjoRwP8iiDkDpPc"),
-      },
-      {
-        label: "Female Participants",
-        place: "Bhadra Hostel",
-        map: mapLink("Bhadra Hostel, IIT Madras", "ChIJPVYLUwBdUjoRjlkV2kJkh_s"),
-      },
-      {
-        place: "Taramani Guest House",
-        map: mapLink("IIT Madras Taramani Guest House", "ChIJU9IcYgBdUjoRuDu9S8It8S4"),
-      },
-    ],
-  },
-  {
-    heading: "Dining Venue",
-    items: [
-      {
-        label: "Breakfast & Dinner",
-        place: "Neelkesh Mess, Himalaya Ground Floor",
-        map: mapLink("12.9871531,80.2358912"),
-      },
-    ],
-  },
   {
     heading: "Conference Venue",
     items: [
@@ -72,6 +43,35 @@ const venueInfo = [
       {
         place: "Department of Mathematics, 5th Floor, KCB",
         map: mapLink("Department of Mathematics, IIT Madras", "ChIJx3gLHYBnUjoR7d_ad-kpFhU"),
+      },
+    ],
+  },
+  {
+    heading: "Dining Venue",
+    items: [
+      {
+        label: "Breakfast & Dinner",
+        place: "Neelkesh Mess, Himalaya Ground Floor",
+        map: mapLink("12.9871531,80.2358912"),
+      },
+    ],
+  },
+  {
+    heading: "Stay",
+    items: [
+      {
+        label: "Male Participants",
+        place: "Ganga Hostel",
+        map: mapLink("Ganga Hostel, IIT Madras", "ChIJ8WQQOQBdUjoRwP8iiDkDpPc"),
+      },
+      {
+        label: "Female Participants",
+        place: "Bhadra Hostel",
+        map: mapLink("Bhadra Hostel, IIT Madras", "ChIJPVYLUwBdUjoRjlkV2kJkh_s"),
+      },
+      {
+        place: "Taramani Guest House",
+        map: mapLink("IIT Madras Taramani Guest House", "ChIJU9IcYgBdUjoRuDu9S8It8S4"),
       },
     ],
   },
@@ -119,15 +119,15 @@ function GeneralPage() {
   return (
     <div className="container-prose py-20">
       <PageHeader
-        eyebrow="General"
-        title="General Information"
-        intro="Venues, stay and dining at IIT Madras, along with travel, registration fees and support."
+        eyebrow="Venue/General"
+        title="Practical Information"
+        intro="Venues, dining and stay at IIT Madras, along with travel, registration fees and support."
       />
 
       <div className="max-w-3xl mx-auto space-y-10 mt-12">
         <article className="border-l-2 border-accent pl-6">
           <p className="text-[0.7rem] uppercase tracking-[0.28em] text-accent mb-2">01</p>
-          <h2 className="font-serif text-2xl text-primary">Venue, Stay &amp; Dining</h2>
+          <h2 className="font-serif text-2xl text-primary">Venue, Dining &amp; Stay</h2>
           <div className="mt-3 space-y-4 text-muted-foreground leading-relaxed text-sm">
             {venueInfo.map((v) => (
               <div key={v.heading}>
