@@ -7,7 +7,7 @@ const nav = [
   { to: "/speakers", label: "Speakers" },
   { to: "/committee", label: "Committee" },
   { to: "/program", label: "Program" },
-  { to: "/general", label: "General" },
+  { to: "/general", label: "Venue/General" },
   { to: "/deadlines", label: "Deadlines" },
   { to: "/gallery", label: "Gallery" },
   { to: "/contact", label: "Contact" },
