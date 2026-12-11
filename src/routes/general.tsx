@@ -119,7 +119,6 @@ function GeneralPage() {
   return (
     <div className="container-prose py-20">
       <PageHeader
-        eyebrow="Venue/General"
         title="Practical Information"
         intro="Venues, dining and stay at IIT Madras, along with travel, registration fees and support."
       />
