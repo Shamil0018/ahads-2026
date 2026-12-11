@@ -48,7 +48,8 @@ const venueInfo = [
     heading: "Dining Venue",
     items: [
       {
-        place: "Breakfast and dinner will be served at the NEELKESH Mess, Himalaya Ground Floor.",
+        label: "Breakfast & Dinner",
+        place: "Neelkesh Mess, Himalaya Ground Floor",
         map: mapLink("12.9871531,80.2358912"),
       },
     ],
@@ -57,7 +58,7 @@ const venueInfo = [
     heading: "Conference Venue",
     items: [
       {
-        place: "CS-15, Department of Computer Science and Engineering, IIT Madras.",
+        place: "CS-15, Department of Computer Science and Engineering, IIT Madras",
         map: mapLink(
           "Department of Computer Science and Engineering, IIT Madras",
           "ChIJEeGofYBdUjoRPFFlSeUkxhA",
@@ -69,7 +70,7 @@ const venueInfo = [
     heading: "Parallel Sessions",
     items: [
       {
-        place: "Department of Mathematics, 5th Floor, KCB.",
+        place: "Department of Mathematics, 5th Floor, KCB",
         map: mapLink("Department of Mathematics, IIT Madras", "ChIJx3gLHYBnUjoR7d_ad-kpFhU"),
       },
     ],
