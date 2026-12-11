@@ -1,6 +1,12 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import radhaImage from "@/assets/Prof. Radha 2.jpg";
 import iitmLogo from "@/assets/iitm logo.png";
+import anrfLogo from "@/assets/anrf logo.png";
+
+const sponsors = [
+  { name: "Global Engagement, IIT Madras", logo: iitmLogo, alt: "IIT Madras Logo" },
+  { name: "Anusandhan National Research Foundation (ANRF)", logo: anrfLogo, alt: "ANRF Logo" },
+];
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -214,15 +220,15 @@ function HomePage() {
           <h2 className="font-serif text-2xl text-primary">Supported by</h2>
           <div className="rule-gold w-16 mx-auto mt-4 mb-8" />
 
-          <div className="flex flex-col items-center justify-center gap-4">
-            <div className="w-20 h-20 flex items-center justify-center bg-transparent">
-              <img src={iitmLogo} alt="IIT Madras Logo" className="w-full h-full object-contain" />
-            </div>
-            <div>
-              <h3 className="font-serif text-lg font-semibold text-foreground">
-                Global Engagement, IIT Madras
-              </h3>
-            </div>
+          <div className="flex flex-col sm:flex-row items-center sm:items-start justify-center gap-10 sm:gap-16">
+            {sponsors.map((s) => (
+              <div key={s.name} className="flex flex-col items-center gap-4 max-w-[16rem]">
+                <div className="w-20 h-20 flex items-center justify-center bg-transparent">
+                  <img src={s.logo} alt={s.alt} className="w-full h-full object-contain" />
+                </div>
+                <h3 className="font-serif text-lg font-semibold text-foreground">{s.name}</h3>
+              </div>
+            ))}
           </div>
         </div>
       </section>
