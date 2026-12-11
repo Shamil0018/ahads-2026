@@ -20,42 +20,86 @@ export const Route = createFileRoute("/general")({
   component: GeneralPage,
 });
 
+const mapLink = (query: string, placeId?: string) =>
+  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}` +
+  (placeId ? `&query_place_id=${placeId}` : "");
+
+const venueInfo = [
+  {
+    heading: "Stay",
+    items: [
+      {
+        label: "Male Participants",
+        place: "Ganga Hostel",
+        map: mapLink("Ganga Hostel, IIT Madras", "ChIJ8WQQOQBdUjoRwP8iiDkDpPc"),
+      },
+      {
+        label: "Female Participants",
+        place: "Bhadra Hostel",
+        map: mapLink("Bhadra Hostel, IIT Madras", "ChIJPVYLUwBdUjoRjlkV2kJkh_s"),
+      },
+    ],
+  },
+  {
+    heading: "Dining Venue",
+    items: [
+      {
+        place: "Breakfast and dinner will be served at the NEELKESH Mess, Himalaya Ground Floor.",
+        map: mapLink("12.9871531,80.2358912"),
+      },
+    ],
+  },
+  {
+    heading: "Conference Venue",
+    items: [
+      {
+        place: "CS-15, Department of Computer Science and Engineering, IIT Madras.",
+        map: mapLink(
+          "Department of Computer Science and Engineering, IIT Madras",
+          "ChIJEeGofYBdUjoRPFFlSeUkxhA",
+        ),
+      },
+    ],
+  },
+  {
+    heading: "Parallel Sessions",
+    items: [
+      {
+        place: "Department of Mathematics, 5th Floor, KCB.",
+        map: mapLink("Department of Mathematics, IIT Madras", "ChIJx3gLHYBnUjoR7d_ad-kpFhU"),
+      },
+    ],
+  },
+];
+
 const sections = [
   {
     title: "How to Reach",
     paragraphs: [
       "By Air",
       "Chennai International Airport (MAA) is about 12 km from the campus, offering both domestic and international connections.",
-      "• Taxi: Prepaid or app-based taxis (Uber, Ola) are available at the airport. The drive to IIT Madras takes 30–45 minutes depending on traffic.",
-      "• Public Transport: MTC buses and suburban trains are options, though less convenient with luggage.",
+      "Taxi: Prepaid or app-based taxis (Uber, Ola) are available at the airport. The drive to IIT Madras takes 30–45 minutes depending on traffic.",
+      "Public Transport: MTC buses and suburban trains are options, though less convenient with luggage.",
       "By Train",
       "Chennai is connected to major Indian cities via two main stations:",
-      "• Chennai Central (MAS): Main rail terminal. Taxis and auto-rickshaws to campus take approximately 30–45 minutes.",
-      "• Chennai Egmore (MS): Primarily serving regional routes. Taxis and auto-rickshaws to campus take 20–30 minutes.",
+      "Chennai Central (MAS): Main rail terminal. Taxis and auto-rickshaws to campus take approximately 30–45 minutes.",
+      "Chennai Egmore (MS): Primarily serving regional routes. Taxis and auto-rickshaws to campus take 20–30 minutes.",
       "By Road",
       "Chennai is accessible via national highways, served by two primary bus terminals:",
-      "• Kilambakkam (KCBT): Southern bus terminus. Connected to the campus via suburban trains, city buses, or taxis.",
-      "• Koyambedu (CMBT): Western bus terminus. Easily accessible via Chennai Metro or city buses.",
-      "• Driving: If driving, use GPS navigation to reach the campus located in Guindy on Sardar Patel Road.",
+      "Kilambakkam (KCBT): Southern bus terminus. Connected to the campus via suburban trains, city buses, or taxis.",
+      "Koyambedu (CMBT): Western bus terminus. Easily accessible via Chennai Metro or city buses.",
+      "Driving: If driving, use GPS navigation to reach the campus located in Guindy on Sardar Patel Road.",
       "Local Transit & Campus Entry",
       "IIT Madras is centrally located and easily accessible from within Chennai:",
-      "• Taxi & Auto: Readily available across the city for direct travel to the campus.",
-      "• Metro & Bus: The nearest Metro station is Guindy. MTC buses stop right outside the campus gate (stops: “IIT Madras” or “CLRI”).",
-      "• Inside the Campus: The campus is vast and green. From the main gate, use the frequent campus shuttle service to reach your venue (e.g., the ICSR building). Check with security at the gate or refer to the campus map for guidance.",
+      "Taxi & Auto: Readily available across the city for direct travel to the campus.",
+      "Metro & Bus: The nearest Metro station is Guindy. MTC buses stop right outside the campus gate (stops: “IIT Madras” or “CLRI”).",
+      "Inside the Campus: The campus is vast and green. From the main gate, use the frequent campus shuttle service to reach your venue (e.g., the ICSR building). Check with security at the gate or refer to the campus map for guidance.",
     ],
   },
   {
     title: "Registration & Fees",
     paragraphs: [
       "Please note that registration pricing is inclusive of the mandatory 18% Goods and Services Tax (GST) as per Government of India regulations.",
-    ],
-  },
-    {
-    title: "Accommodation",
-    paragraphs: [
-      "Lodging options feature the IIT Madras guest houses, campus hostels, and Ginger Hotel inside the IITM Research Park, alongside selected local hotels close to the campus. Booking guides and reservation procedures will be announced shortly.",
-      "Hostel lodging on campus will be arranged on a paid basis for students, postdoctoral fellows, research associates, and doctoral scholars. Depending on the allocation of sponsorships and funding grants, this accommodation charge may be waived. Further details will be communicated in due course.",
-      "Beware of phishing emails: The organizers have not authorized any third party to handle accommodation bookings. Please do not respond to such emails or share personal or payment details.",
     ],
   },
   {
@@ -72,14 +116,47 @@ function GeneralPage() {
       <PageHeader
         eyebrow="General"
         title="General Information"
-        intro="Important guidelines regarding registration fees, accommodation options, hotel bookings, and travel support."
+        intro="Venues, stay and dining at IIT Madras, along with travel, registration fees and support."
       />
 
       <div className="max-w-3xl mx-auto space-y-10 mt-12">
+        <article className="border-l-2 border-accent pl-6">
+          <p className="text-[0.7rem] uppercase tracking-[0.28em] text-accent mb-2">01</p>
+          <h2 className="font-serif text-2xl text-primary">Venue, Stay &amp; Dining</h2>
+          <div className="mt-3 space-y-4 text-muted-foreground leading-relaxed text-sm">
+            {venueInfo.map((v) => (
+              <div key={v.heading}>
+                <h3 className="font-serif text-lg text-primary font-bold mt-6 mb-2">{v.heading}</h3>
+                <div className="space-y-4">
+                  {v.items.map((item) => (
+                    <div
+                      key={item.place}
+                      className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2"
+                    >
+                      <p>
+                        {"label" in item && item.label ? `${item.label}: ` : ""}
+                        {item.place}
+                      </p>
+                      <a
+                        href={item.map}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex shrink-0 self-start sm:self-auto items-center border border-border px-4 py-2 text-xs uppercase tracking-wider text-primary hover:bg-secondary transition-colors rounded-sm"
+                      >
+                        View on Google Maps
+                      </a>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </article>
+
         {sections.map((s, i) => (
           <article key={s.title} className="border-l-2 border-accent pl-6">
             <p className="text-[0.7rem] uppercase tracking-[0.28em] text-accent mb-2">
-              {String(i + 1).padStart(2, "0")}
+              {String(i + 2).padStart(2, "0")}
             </p>
             <h2 className="font-serif text-2xl text-primary">{s.title}</h2>
             <div className="mt-3 space-y-4 text-muted-foreground leading-relaxed text-sm">
@@ -94,21 +171,6 @@ function GeneralPage() {
                     <h3 key={idx} className="font-serif text-lg text-primary font-bold mt-6 mb-2">
                       {p.toString()}
                     </h3>
-                  );
-                }
-                if (p.startsWith("Beware of phishing emails")) {
-                  return (
-                    <p key={idx} className="font-bold text-primary">
-                      {p}
-                    </p>
-                  );
-                }
-                if (p.startsWith("• ")) {
-                  return (
-                    <div key={idx} className="flex gap-2 pl-4">
-                      <span className="text-accent shrink-0">◆</span>
-                      <span>{p.substring(2)}</span>
-                    </div>
                   );
                 }
                 return <p key={idx}>{p}</p>;
