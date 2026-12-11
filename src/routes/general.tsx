@@ -38,6 +38,10 @@ const venueInfo = [
         place: "Bhadra Hostel",
         map: mapLink("Bhadra Hostel, IIT Madras", "ChIJPVYLUwBdUjoRjlkV2kJkh_s"),
       },
+      {
+        place: "Taramani Guest House",
+        map: mapLink("IIT Madras Taramani Guest House", "ChIJU9IcYgBdUjoRuDu9S8It8S4"),
+      },
     ],
   },
   {
